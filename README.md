@@ -2,7 +2,9 @@
 
 Ten free watch faces for Garmin Connect IQ watches: seven styled after sports-car instrument clusters, a shell-session face in English and in Chinese, and a battery-friendly everyday face.
 
-If you like them, a tip is appreciated: <https://buymeacoffee.com/senturk>
+If you like them, a tip is appreciated:
+
+<a href="https://buymeacoffee.com/senturk"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=%E2%98%95&slug=senturk&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff" alt="Buy me a coffee" height="50"></a>
 
 <table>
   <tr>
