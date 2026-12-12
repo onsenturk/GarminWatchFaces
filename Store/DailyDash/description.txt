@@ -1,0 +1,19 @@
+A battery-friendly everyday face in the style of the stock fēnix faces.
+
+Short dashed gauges along the bezel track your steps (left) and projected calories (right). Above the big time you get a weekday strip with today marked, the date, your body battery and a recovery ring with the hours left. Notifications sit at 9 o'clock and the next sunrise or sunset at 3 o'clock. Below the time is a weather row with today's high and low, and along the bottom are your step count, battery days and calories.
+
+Touch and hold any item to open the matching Garmin glance (steps, calories, battery, body battery, recovery, weather, calendar, notifications, sunrise/sunset). This works on touchscreen watches with Connect IQ 4.2 or newer; on other watches the face looks and works the same without it.
+
+Battery friendly: the face redraws once a minute, uses no background service and makes no web requests; temperatures and weather come from the weather your phone already syncs. Always-on mode shows only a dim time and date, shifted slightly every minute to protect the AMOLED screen.
+
+Curved labels follow the bezel on newer watches; older watches use the same layout with straight text. Items a watch can't provide, such as recovery time or body battery, are simply left out.
+
+Calories are projected for the whole day: what you have burned so far plus your resting calories for the rest of the day, using your Garmin user profile.
+
+Privacy: the face reads only the data shown on screen. It collects, stores and sends nothing.
+
+If you like it, a tip is appreciated: https://buymeacoffee.com/senturk
+
+Compatible with round watches: fēnix 5 Plus, 6, 7, 8, 9 and E (including Pro, Solar and the S, X and Sapphire variants); epix (Gen 2) and epix Pro (Gen 2); Forerunner 55, 165, 245, 255, 265, 570, 645 Music, 745, 945, 955, 965 and 970; Venu, Venu 2, 2 Plus, 2S, 3, 3S and 4; vívoactive 3 Music, 4, 4S, 5 and 6; MARQ (Gen 1 and Gen 2); Enduro and Enduro 3; Instinct 3 AMOLED and Instinct Crossover AMOLED; Descent Mk2, Mk3 and G2; Approach S50 and S70; D2 Air, Air X10, Mach 1 and Mach 2.
+
+Not affiliated with or endorsed by Garmin.

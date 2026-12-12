@@ -1,0 +1,16 @@
+info face="time" size=95 bold=0 italic=0 charset="" unicode=1 stretchH=100 smooth=1 aa=1 padding=0,0,0,0 spacing=2,2
+common lineHeight=83 base=77 scaleW=1024 scaleH=76 pages=1 packed=0
+page id=0 file="time.png"
+chars count=12
+char id=48 x=2 y=2 width=57 height=72 xoffset=0 yoffset=6 xadvance=57 page=0 chnl=15
+char id=49 x=61 y=2 width=57 height=70 xoffset=0 yoffset=7 xadvance=57 page=0 chnl=15
+char id=50 x=120 y=2 width=57 height=71 xoffset=0 yoffset=6 xadvance=57 page=0 chnl=15
+char id=51 x=179 y=2 width=57 height=71 xoffset=0 yoffset=7 xadvance=57 page=0 chnl=15
+char id=52 x=238 y=2 width=57 height=70 xoffset=0 yoffset=7 xadvance=57 page=0 chnl=15
+char id=53 x=297 y=2 width=57 height=71 xoffset=0 yoffset=7 xadvance=57 page=0 chnl=15
+char id=54 x=356 y=2 width=57 height=71 xoffset=0 yoffset=7 xadvance=57 page=0 chnl=15
+char id=55 x=415 y=2 width=57 height=70 xoffset=0 yoffset=7 xadvance=57 page=0 chnl=15
+char id=56 x=474 y=2 width=57 height=72 xoffset=0 yoffset=6 xadvance=57 page=0 chnl=15
+char id=57 x=533 y=2 width=57 height=71 xoffset=0 yoffset=6 xadvance=57 page=0 chnl=15
+char id=58 x=592 y=2 width=57 height=55 xoffset=0 yoffset=23 xadvance=57 page=0 chnl=15
+char id=95 x=651 y=2 width=57 height=16 xoffset=0 yoffset=77 xadvance=57 page=0 chnl=15

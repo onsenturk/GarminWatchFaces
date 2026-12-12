@@ -1,0 +1,2 @@
+# Screenshot builds: keep the demo data, drop the empty stand-in (see Shared/source/Demo.mc).
+base.excludeAnnotations = nodemo

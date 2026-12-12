@@ -1,0 +1,29 @@
+Your wrist, as a terminal, with Simplified Chinese labels.
+
+GarminCLI-CN is the Chinese edition of GarminCLI: a shell session on a black screen with faint scanlines.
+
+$ date
+Big green time with a blinking cursor, then the date, weekday and ISO week number written in Chinese (2026年12月12日 星期六 第50周), whatever language the watch is set to.
+
+$ status --today
+步数 steps against your goal, 电量 battery and 身体 body battery as ASCII bars, 卡路里 calories, 气温 today's high/low, 通知 unread notifications, and 日出/日落 the next sunrise or sunset.
+
+The bar colors tell you how you're doing at a glance: steps by pace over the day (7:00-22:00), battery by days left (percent where the watch has no estimate), and body battery under 30, 30-60 and over 60.
+
+Touch and hold a row to open the matching Garmin glance (steps, battery, body battery, calories, weather, notifications, calendar, sunrise/sunset).
+
+Always-on mode shows the time in hollow digits, shifted slightly to protect the AMOLED screen, so it is easy on the battery.
+
+Calories are projected for the whole day: what you have burned so far plus your resting calories for the rest of the day.
+
+GarminCLI 简体中文版：把你的手腕变成一个终端。黑色屏幕上有淡淡的扫描线，绿色大字显示时间，下方依次是日期（含星期和周数）、步数、电量、身体电量、卡路里、气温、通知，以及下一次日出或日落。长按任意一行，可以打开对应的 Garmin 数据页面。
+
+Privacy: the face reads only the data shown on screen. It collects, stores and sends nothing.
+
+If you like it, a tip is appreciated: https://buymeacoffee.com/senturk
+
+Compatible with round AMOLED watches: fēnix 8, 8 Pro, 9, 9 Pro and E; epix (Gen 2) and epix Pro (Gen 2); Forerunner 165, 265, 570, 965 and 970; Venu, Venu 2, 2 Plus, 2S, 3, 3S and 4; vívoactive 5 and 6; Instinct 3 AMOLED and Instinct Crossover AMOLED; MARQ (Gen 2); Approach S50 and S70; Descent G2 and Mk3; D2 Air, Air X10, Mach 1 and Mach 2.
+
+On the first-generation Venu and the D2 Air, the touch-and-hold shortcuts and the sunrise/sunset row aren't available.
+
+Not affiliated with or endorsed by Garmin.

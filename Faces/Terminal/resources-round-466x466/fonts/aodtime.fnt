@@ -1,0 +1,15 @@
+info face="aodtime" size=107 bold=0 italic=0 charset="" unicode=1 stretchH=100 smooth=1 aa=1 padding=0,0,0,0 spacing=2,2
+common lineHeight=96 base=89 scaleW=1024 scaleH=90 pages=1 packed=0
+page id=0 file="aodtime.png"
+chars count=11
+char id=48 x=2 y=2 width=68 height=86 xoffset=-2 yoffset=7 xadvance=64 page=0 chnl=15
+char id=49 x=72 y=2 width=68 height=83 xoffset=-2 yoffset=8 xadvance=64 page=0 chnl=15
+char id=50 x=142 y=2 width=68 height=84 xoffset=-2 yoffset=7 xadvance=64 page=0 chnl=15
+char id=51 x=212 y=2 width=68 height=85 xoffset=-2 yoffset=8 xadvance=64 page=0 chnl=15
+char id=52 x=282 y=2 width=68 height=83 xoffset=-2 yoffset=8 xadvance=64 page=0 chnl=15
+char id=53 x=352 y=2 width=68 height=85 xoffset=-2 yoffset=8 xadvance=64 page=0 chnl=15
+char id=54 x=422 y=2 width=68 height=85 xoffset=-2 yoffset=8 xadvance=64 page=0 chnl=15
+char id=55 x=492 y=2 width=68 height=83 xoffset=-2 yoffset=8 xadvance=64 page=0 chnl=15
+char id=56 x=562 y=2 width=68 height=86 xoffset=-2 yoffset=7 xadvance=64 page=0 chnl=15
+char id=57 x=632 y=2 width=68 height=84 xoffset=-2 yoffset=7 xadvance=64 page=0 chnl=15
+char id=58 x=702 y=2 width=68 height=66 xoffset=-2 yoffset=27 xadvance=64 page=0 chnl=15

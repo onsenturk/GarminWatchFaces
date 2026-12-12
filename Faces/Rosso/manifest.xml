@@ -1,0 +1,99 @@
+<?xml version="1.0"?>
+<iq:manifest version="3" xmlns:iq="http://www.garmin.com/xml/connectiq">
+    <iq:application id="A9B9B0A9C0F94C60A0B92259DBADD0B2" type="watchface" name="@Strings.AppName"
+        entry="RossoApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="3.2.0">
+        <iq:products>
+            <iq:product id="approachs50"/>
+            <iq:product id="approachs7042mm"/>
+            <iq:product id="approachs7047mm"/>
+            <iq:product id="d2air"/>
+            <iq:product id="d2airx10"/>
+            <iq:product id="d2mach1"/>
+            <iq:product id="d2mach2"/>
+            <iq:product id="descentg2"/>
+            <iq:product id="descentmk343mm"/>
+            <iq:product id="descentmk351mm"/>
+            <iq:product id="epix2"/>
+            <iq:product id="epix2pro42mm"/>
+            <iq:product id="epix2pro47mm"/>
+            <iq:product id="epix2pro51mm"/>
+            <iq:product id="fenix843mm"/>
+            <iq:product id="fenix847mm"/>
+            <iq:product id="fenix8pro47mm"/>
+            <iq:product id="fenix943mm"/>
+            <iq:product id="fenix947mm"/>
+            <iq:product id="fenix9pro43mm"/>
+            <iq:product id="fenix9pro47mm"/>
+            <iq:product id="fenix9pro51mm"/>
+            <iq:product id="fenixe"/>
+            <iq:product id="fr165"/>
+            <iq:product id="fr165m"/>
+            <iq:product id="fr265"/>
+            <iq:product id="fr265s"/>
+            <iq:product id="fr57042mm"/>
+            <iq:product id="fr57047mm"/>
+            <iq:product id="fr965"/>
+            <iq:product id="fr970"/>
+            <iq:product id="instinct3amoled45mm"/>
+            <iq:product id="instinct3amoled50mm"/>
+            <iq:product id="instinctcrossoveramoled"/>
+            <iq:product id="marq2"/>
+            <iq:product id="marq2aviator"/>
+            <iq:product id="venu"/>
+            <iq:product id="venu2"/>
+            <iq:product id="venu2plus"/>
+            <iq:product id="venu2s"/>
+            <iq:product id="venu3"/>
+            <iq:product id="venu3s"/>
+            <iq:product id="venu441mm"/>
+            <iq:product id="venu445mm"/>
+            <iq:product id="venud"/>
+            <iq:product id="vivoactive5"/>
+            <iq:product id="vivoactive6"/>
+        </iq:products>
+        <iq:permissions>
+            <iq:uses-permission id="UserProfile"/>
+            <iq:uses-permission id="ComplicationSubscriber"/>
+            <iq:uses-permission id="SensorHistory"/>
+        </iq:permissions>
+        <iq:languages>
+            <iq:language>ara</iq:language>
+            <iq:language>bul</iq:language>
+            <iq:language>ces</iq:language>
+            <iq:language>dan</iq:language>
+            <iq:language>deu</iq:language>
+            <iq:language>dut</iq:language>
+            <iq:language>eng</iq:language>
+            <iq:language>est</iq:language>
+            <iq:language>fin</iq:language>
+            <iq:language>fre</iq:language>
+            <iq:language>gre</iq:language>
+            <iq:language>heb</iq:language>
+            <iq:language>hrv</iq:language>
+            <iq:language>hun</iq:language>
+            <iq:language>ind</iq:language>
+            <iq:language>ita</iq:language>
+            <iq:language>jpn</iq:language>
+            <iq:language>kor</iq:language>
+            <iq:language>lav</iq:language>
+            <iq:language>lit</iq:language>
+            <iq:language>nob</iq:language>
+            <iq:language>pol</iq:language>
+            <iq:language>por</iq:language>
+            <iq:language>ron</iq:language>
+            <iq:language>rus</iq:language>
+            <iq:language>slo</iq:language>
+            <iq:language>slv</iq:language>
+            <iq:language>spa</iq:language>
+            <iq:language>swe</iq:language>
+            <iq:language>tha</iq:language>
+            <iq:language>tur</iq:language>
+            <iq:language>ukr</iq:language>
+            <iq:language>vie</iq:language>
+            <iq:language>zhs</iq:language>
+            <iq:language>zht</iq:language>
+            <iq:language>zsm</iq:language>
+        </iq:languages>
+        <iq:barrels/>
+    </iq:application>
+</iq:manifest>

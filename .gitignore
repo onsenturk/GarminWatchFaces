@@ -1,0 +1,23 @@
+# Developer signing key: never commit, keep a private backup (needed for store updates)
+keys/
+
+# Build output
+bin/
+gen/
+mir/
+internal-mir/
+*.prg
+*.prg.debug.xml
+*.iq
+
+# Python
+__pycache__/
+*.pyc
+
+# Local editor and tool state (machine paths, user names)
+.vscode/
+.github/modernize/
+
+# Early mockup renders: Terminal.png and Terminal-735xt.png come from the .html files next to them.
+# These two simulator screenshots are from earlier iterations of the face and are superseded.
+Mockups/Terminal-simulator*.png
