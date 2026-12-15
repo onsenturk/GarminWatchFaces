@@ -65,13 +65,13 @@ FACES = [
     dict(cls="Hexa", name="Hexa", id="1633F18C36274E14906872228D4D94C5",
          ttf="Orbitron-VF.ttf", weight=800, accent="#FFB400", icon="HX",
          fonts=dict(Time=(84, TIME_CHARS), Label=(20, None), Small=(16, None))),
-    dict(cls="Terminal", name="GarminCLI", id="E9A650CE13884717A418B18F508AC403",
+    dict(cls="Terminal", name="Terminal", id="E9A650CE13884717A418B18F508AC403",
          ttf="JetBrainsMono-VF.ttf", weight=400, accent="#39FF7A", icon=">_",
          fonts=dict(Time=(104, TIME_CHARS + "_", dict(weight=800)),
                     AodTime=(104, TIME_CHARS, dict(outline=2)),
                     Text=(20, TERMINAL_CHARS, dict(full_line=True)),
                     Small=(15, TERMINAL_CHARS, dict(full_line=True)))),
-    dict(cls="TerminalCN", name="GarminCLI-CN", id="C4884C1AF8284471823652D8E140B91C",
+    dict(cls="TerminalCN", name="Terminal-CN", id="C4884C1AF8284471823652D8E140B91C",
          ttf="JetBrainsMono-VF.ttf", weight=400, accent="#39FF7A", icon="终端",
          icon_ttf="NotoSansSC-VF.ttf", cjk_ttf="NotoSansSC-VF.ttf",
          sources=["../Terminal/source/TerminalView.mc"],
@@ -103,7 +103,7 @@ PRODUCTS = sorted(p for ids in SCREENS.values() for p in ids)
 
 
 def languages():
-    with open(os.path.join(ROOT, "DailyDash", "manifest.xml"), encoding="utf-8") as f:
+    with open(os.path.join(ROOT, "Faces", "DailyDash", "manifest.xml"), encoding="utf-8") as f:
         return re.findall(r"<iq:language>\w+</iq:language>", f.read())
 
 

@@ -1,6 +1,6 @@
 Your wrist, as a terminal.
 
-GarminCLI is a shell session on a black screen with faint scanlines:
+Terminal is a shell session on a black screen with faint scanlines:
 
 $ date
 Big green time with a blinking cursor, the full date and the ISO week number.
@@ -10,7 +10,7 @@ Steps against your goal, battery and body battery as ASCII bars, calories, today
 
 The bar colors tell you how you're doing at a glance: steps by pace over the day (7:00-22:00), battery by days left (percent where the watch has no estimate), and body battery under 30, 30-60 and over 60.
 
-Touch and hold a row to open the matching Garmin glance (steps, battery, body battery, calories, weather, notifications, calendar, sunrise/sunset).
+Touch and hold a row to open the matching glance (steps, battery, body battery, calories, weather, notifications, calendar, sunrise/sunset).
 
 Always-on mode shows the time in hollow digits, shifted slightly to protect the AMOLED screen, so it is easy on the battery.
 

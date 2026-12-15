@@ -17,8 +17,8 @@ If you like them, a tip is appreciated:
   <tr>
     <td align="center"><img src="Store/Rosso/screenshot.png" width="170" alt="Rosso"><br><b>Rosso</b></td>
     <td align="center"><img src="Store/Hexa/screenshot.png" width="170" alt="Hexa"><br><b>Hexa</b></td>
-    <td align="center"><img src="Store/Terminal/screenshot.png" width="170" alt="GarminCLI"><br><b>GarminCLI</b></td>
-    <td align="center"><img src="Store/TerminalCN/screenshot.png" width="170" alt="GarminCLI-CN"><br><b>GarminCLI-CN</b></td>
+    <td align="center"><img src="Store/Terminal/screenshot.png" width="170" alt="Terminal"><br><b>Terminal</b></td>
+    <td align="center"><img src="Store/TerminalCN/screenshot.png" width="170" alt="Terminal-CN"><br><b>Terminal-CN</b></td>
     <td align="center"><img src="Store/DailyDash/screenshot.png" width="170" alt="DailyDash"><br><b>DailyDash</b></td>
   </tr>
 </table>
@@ -32,8 +32,8 @@ If you like them, a tip is appreciated:
 | `FiveDials` | Five Dials | Five round instruments |
 | `Rosso` | Rosso | Yellow tachometer |
 | `Hexa` | Hexa | Angular segments and hexagons |
-| `Terminal` | GarminCLI | Shell session, green on black |
-| `TerminalCN` | GarminCLI-CN | The same shell session in Simplified Chinese |
+| `Terminal` | Terminal | Shell session, green on black |
+| `TerminalCN` | Terminal-CN | The same shell session in Simplified Chinese |
 | `DailyDash` | DailyDash | Battery-friendly everyday face in the style of the stock fēnix faces |
 
 The first nine are generated from one shared core (`Shared/`) and run on 47 round AMOLED watch models: fēnix, epix, Forerunner, Venu, vívoactive, Instinct, MARQ, Descent, Approach and D2. `DailyDash` is hand-written and covers 98 products, MIP watches included. The face details, the device list and the font pipeline are in [Faces/README.md](Faces/README.md) and [Faces/DailyDash/README.md](Faces/DailyDash/README.md).

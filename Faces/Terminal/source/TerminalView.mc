@@ -11,7 +11,7 @@ import Toybox.WatchUi;
 //! or sunset. Always-on shows hollow digits under `$ sleep --until=wrist`.
 class TerminalView extends DashView {
     private const USER = "user";
-    private const HOST = "garmin";
+    private const HOST = "watch";
     private const BAR = 10;
     // The waking day the step goal is paced over: 7:00 to 22:00.
     private const WAKE_START_MIN = 7 * 60;

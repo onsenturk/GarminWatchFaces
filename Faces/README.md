@@ -14,9 +14,9 @@ Seven watch faces in the style of sports-car instrument clusters, plus a termina
 | `Terminal` | Shell session, green on black with scanlines | JetBrains Mono | `date` (time with blinking cursor, date, ISO week), `status --today` (steps of goal, battery and body battery as ASCII bars, calories, high/low, notifications, next sunrise/sunset); bar colors: steps by pace over 7:00–22:00, battery by days left (percent where the watch has no estimate), body battery under 30 / 30–60 / over 60; always-on shows hollow digits |
 | `TerminalCN` | `Terminal` in Simplified Chinese | JetBrains Mono, Noto Sans SC | Same screen with Chinese words (步数 电量 身体 卡路里 气温 通知 日出/日落) and the date as `date` prints it under zh_CN (`2026年12月12日 星期六 第50周`), whatever language the watch uses |
 
-`Terminal` is listed in the Connect IQ Store as **GarminCLI** and `TerminalCN` as **GarminCLI-CN** (the `name` in `Shared/tools/make_faces.py`; the folders and classes keep the old names). Their prompt reads `user@garmin` on every watch (`HOST` in `Terminal/source/TerminalView.mc`).
+`Terminal` is listed in the Connect IQ Store as **Terminal** and `TerminalCN` as **Terminal-CN** (the `name` in `Shared/tools/make_faces.py`). Their prompt reads `user@watch` on every watch (`HOST` in `Terminal/source/TerminalView.mc`).
 
-Names, layouts and colors are original. Don't add car brands' names, logos, badges or typefaces: they're trademarks and licensed fonts, and Garmin's [app review guidelines](https://developer.garmin.com/connect-iq/articles/app-review-guidelines/Overview.html) reject apps that use IP the developer doesn't own or license. Store titles, descriptions and screenshots must avoid them too.
+Names, layouts and colors are original. Don't add car brands' names, logos, badges or typefaces: they're trademarks and licensed fonts, and Garmin's [app review guidelines](https://developer.garmin.com/connect-iq/articles/app-review-guidelines/Overview.html) reject apps that use IP the developer doesn't own or license. The same goes for Garmin's own name and product names, which are only fine for saying which watches an app runs on: Garmin rejected the first `Terminal` listing, then called GarminCLI, for having its name in the title. Store titles, descriptions and screenshots must avoid them too.
 
 ## Layout
 
